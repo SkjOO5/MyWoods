@@ -1,8 +1,9 @@
 import { useState, useEffect } from "react";
 import Card from "../components/molecule/card";
 import CardData from "../sampleData/cardData";
+import { API_BASE } from "../config";
 
-const API = "http://localhost:5000/api/listings";
+const API = `${API_BASE}/api/listings`;
 
 const WoodsPage = () => {
   const [listings, setListings] = useState([]);

@@ -1,8 +1,9 @@
 import { useState } from "react";
 import { useNavigate, Link } from "react-router";
 import { useAuth } from "../context/AuthContext";
+import { API_BASE } from "../config";
 
-const API = "http://localhost:5000/api/auth";
+const API = `${API_BASE}/api/auth`;
 
 export default function LoginPage() {
   const [mode, setMode] = useState("login"); // "login" | "register"

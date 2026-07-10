@@ -1,8 +1,9 @@
 import { useState, useEffect } from "react";
 import { useAuth } from "../context/AuthContext";
+import { API_BASE } from "../config";
 
-const LISTINGS_API = "http://localhost:5000/api/listings";
-const MESSAGES_API = "http://localhost:5000/api/messages";
+const LISTINGS_API = `${API_BASE}/api/listings`;
+const MESSAGES_API = `${API_BASE}/api/messages`;
 
 const EMPTY_FORM = {
   title: "",
