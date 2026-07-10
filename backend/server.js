@@ -17,7 +17,19 @@ const PORT = process.env.PORT || 5000;
 // ─── Middleware ──────────────────────────────────────────────────────────────
 app.use(
   cors({
-    origin: "http://localhost:5173", // Vite dev server
+    origin: (origin, callback) => {
+      // Allow requests with no origin (like mobile apps or Postman)
+      if (!origin) return callback(null, true);
+      
+      const isLocal = origin.startsWith("http://localhost:");
+      const isVercel = origin.endsWith(".vercel.app");
+      
+      if (isLocal || isVercel) {
+        callback(null, true);
+      } else {
+        callback(new Error("Not allowed by CORS"), false);
+      }
+    },
     credentials: true,
   })
 );

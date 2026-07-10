@@ -22,9 +22,9 @@ function Footer() {
 
         <div className="footer-contact">
           <h3>Contact</h3>
-          <p>hello@mywoods.example</p>
-          <p>+91 98765 43210</p>
-          <p>New Delhi, India</p>
+          <p>dhairynath1974@gmail.com</p>
+          <p>+91 8303322732</p>
+          <p>Lucknow, Uttar Pradesh, India</p>
         </div>
       </div>
 
