@@ -69,7 +69,7 @@ export default function ContactPage() {
 
           <div className="info-box">
             <h4>Phone</h4>
-            <p>+91 98765 43210</p>
+            <p>+91 8303322732</p>
           </div>
         </div>
 
